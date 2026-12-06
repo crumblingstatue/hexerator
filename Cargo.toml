@@ -38,7 +38,6 @@ paste = "1.0.14"
 iced-x86 = "1.21.0"
 strum = { version = "0.28", features = ["derive"] }
 egui_code_editor = "0.4.1"
-# luajit breaks with panic=abort, because it relies on unwinding for exception handling
 mlua = { version = "0.12", features = ["luau", "vendored"] }
 egui-file-dialog = "0.15"
 human_bytes = "0.4.3"
@@ -68,10 +67,8 @@ opt-level = 2
 
 [profile.dev]
 debug = "line-tables-only"
-panic = "abort"
 
 [profile.release]
-panic = "abort"
 lto = "thin"
 codegen-units = 1
 
