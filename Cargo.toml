@@ -67,6 +67,7 @@ constcat = "0.6.0"
 opt-level = 2
 
 [profile.dev]
+debug = "line-tables-only"
 panic = "abort"
 
 [profile.release]
